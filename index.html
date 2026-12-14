@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pequenos Heróis da Bíblia | Bonecos colecionáveis de 10 cm</title>
+<meta name="description" content="Cinco heróis da Bíblia em miniatura: Davi, Jesus, José, Moisés e Noé. R$ 12,00 cada, na Shopee.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header class="top"><a class="logo" href="index.html">Pequenos Heróis</a><a class="go" href="loja.html">Loja <span id="cc"></span></a></header>
+
+<section class="hero">
+  <i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i>
+  <div class="copy">
+    <span class="pill">Coleção bíblica · 10 cm</span>
+    <h1>Cinco heróis da Bíblia <em>ganham vida</em></h1>
+    <p>Bonecos de 10 cm para guardar, presentear e contar histórias. Toque no vídeo e conheça cada um.</p>
+    <div class="ctas"><a class="btn" href="loja.html" id="cta1">Quero a coleção</a><button class="ghost" id="play">▶ Ver com som</button></div>
+    <p class="price">R$ 12,00 cada · compra segura pela Shopee</p>
+  </div>
+  <div class="phone" id="phone">
+    <video id="main" src="videos/principal.mp4" poster="videos/davi_poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+    <button class="snd" id="snd" aria-label="Ativar som">🔇</button>
+    <img class="fl f1" src="images/davi.webp" alt=""><img class="fl f2" src="images/noe.webp" alt="">
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div><span>Davi</span><span>✦</span><span>Jesus</span><span>✦</span><span>José</span><span>✦</span><span>Moisés</span><span>✦</span><span>Noé</span><span>✦</span><span>Davi</span><span>✦</span><span>Jesus</span><span>✦</span><span>José</span><span>✦</span><span>Moisés</span><span>✦</span><span>Noé</span><span>✦</span></div></div>
+
+<section class="pick" id="pick">
+  <h2 class="rv">Escolha um herói e veja a história</h2>
+  <div class="tabs rv" id="tabs"></div>
+  <div class="show rv">
+    <div class="vid"><video id="hv" playsinline muted autoplay></video><div class="bar"><i id="prog"></i></div></div>
+    <div class="info" id="info"></div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="rv"><b data-n="5">0</b><span>heróis para colecionar</span></div>
+  <div class="rv"><b data-n="10">0</b><span>cm de altura, perfeito para qualquer cantinho</span></div>
+  <div class="rv"><b>R$ 12</b><span>cada boneco</span></div>
+  <div class="rv"><b>🎁</b><span>Presente que conta uma história</span></div>
+</section>
+
+<section class="end">
+  <div class="mini" id="mini"></div>
+  <h2 class="rv">Leve a coleção completa para casa</h2>
+  <p>Cada boneco custa R$ 12,00. A compra é feita pela Shopee.</p>
+  <a class="btn" href="loja.html?kit=1" id="cta2">Montar minha coleção</a>
+  <small>Pequenos Heróis</small>
+</section>
+
+<div class="sticky" id="sticky"><span>Coleção a R$ 12 cada</span><a class="btn" href="loja.html">Comprar</a></div>
+<div class="modal" id="modal"><button class="xx" id="xx" aria-label="Fechar">×</button><video id="mv" src="videos/principal-hd.mp4" controls playsinline></video></div>
+<script src="landing.js"></script>
+</body>
+</html>

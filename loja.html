@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pequenos Heróis da Bíblia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html" style="text-decoration:none;color:inherit">Pequenos Heróis</a>
+  <button class="cartbtn" id="openCart" aria-label="Abrir carrinho">Carrinho <span class="badge" id="count">0</span></button>
+</header>
+
+<div class="hero">
+  <span class="pill">Coleção bíblica · 10 cm · Vendido na Shopee</span>
+  <h1>Os heróis da Bíblia, bem pertinho de você</h1>
+  <p>Bonecos colecionáveis de 10 cm para presentear, decorar e contar histórias.</p>
+  <div class="ctas"><a class="p" href="#loja">Ver coleção</a><a class="s" href="https://shopee.com.br" target="_blank" rel="noopener">Nossa loja na Shopee</a></div>
+</div>
+
+<div class="mainvid"><video src="videos/principal.mp4" poster="videos/davi_poster.jpg" autoplay muted loop playsinline id="mv"></video><button class="snd" id="snd" aria-label="Ativar som">🔇</button></div>
+<div class="stage" id="stage"><div class="track" id="track"></div></div>
+<p class="hint" id="hint">Toque em um boneco para escolher</p>
+
+
+<section class="shop" id="loja">
+  <h2>Coleção completa</h2>
+  <div class="prog"><div class="pb"><i id="pf"></i></div><span id="pt"></span><button class="kit" id="kit">Levar os 5 heróis</button></div>
+  
+  <div class="grid" id="grid"></div>
+</section>
+<div class="foot"><b>Pequenos Heróis</b><span>Bonecos colecionáveis de 10 cm. Vendido na Shopee, com a compra feita dentro da plataforma.</span></div>
+
+<div class="ov" id="ov"></div>
+<div class="panel" id="prod" role="dialog" aria-modal="true"></div>
+<aside class="panel" id="cart" role="dialog" aria-modal="true" aria-label="Carrinho">
+  <button class="x" id="closeCart" aria-label="Fechar">×</button>
+  <h2 style="font-size:26px;margin:4px 0 8px">Seu carrinho</h2>
+  <div class="list" id="lines"></div>
+  <div class="tot"><span>Total</span><span id="total">R$ 0,00</span></div>
+  <button class="wide" id="checkout">Finalizar na Shopee</button>
+  <p class="note">A compra é concluída dentro da Shopee.</p>
+</aside>
+<div class="toast" id="toast"></div>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
